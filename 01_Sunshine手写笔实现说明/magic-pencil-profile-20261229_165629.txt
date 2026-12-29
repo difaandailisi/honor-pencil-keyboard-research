@@ -1,0 +1,215 @@
+=== Magic-Pencil 3 Profile (RAW, NO MASKING) ===
+collected_at=Tue Dec 29 16:56:29 CST 2026
+device_model=CGA-W00
+device_board=CGA
+android_release=17
+build_display=CGA-W00 11.0.0.125(SP1C00E120R104P1)
+
+=== [1] Settings.Global (all pencil/stylus keys, verbatim) ===
+
+=== [2] Settings.Secure / System (pencil/stylus) ===
+
+=== [3] System properties (pencil/stylus) ===
+[msc.stylus.globalwrite]: [true]
+[msc.stylus.mpen_zone]: [43]
+
+=== [4] Bluetooth paired devices (Magic-Pencil entries + HID/HOGP state) ===
+        [LE UUIDs    ]: 00001812-0000-1000-8000-00805f9b34fb
+    XX:XX:XX:XX:AA:4A(Public ) => XX:XX:XX:XX:AA:4A(Public ) [  LE  ] [0x00051C] [Pairing Algorithm BR/EDR: N/A LE: N/A] [ACL BR/EDR:N LE:Y] [ Encryption status(BR/EDR): N/A LE: EncryptionStatus{keySize=16, algorithm=2]] HONOR Magic-Pencil 3
+        [LE UUIDs    ]: 0000180f-0000-1000-8000-00805f9b34fb 00001812-0000-1000-8000-00805f9b34fb
+    XX:XX:XX:XX:D0:B0(Public ) => XX:XX:XX:XX:XX:XX(Unknown) [  LE  ] [0x00051C] [Pairing Algorithm BR/EDR: N/A LE: N/A] [ACL BR/EDR:N LE:N] [ Encryption status(BR/EDR): N/A LE: N/A] HONOR Magic-Pencil 3
+  GATT
+LE Gatt clients controlling AutoActiveMode:
+Profile: GattService
+      app_if: 69, appName: com.hihonor.hnbluetoothpencilmanager, transport: AUTO
+  GATT Advertiser Map:
+  GATT Client Map:
+  GATT Server Map:
+  GATT Handle Map:
+ XX:XX:XX:XX:29:40 : Selected transport=2 HID connection state=0 HOGP connection state=0
+ XX:XX:XX:XX:AA:4A : Selected transport=2 HID connection state=0 HOGP connection state=2
+TbsGatt instance (CCID= 1) event log:
+MediaControlGattService instance (CCID=2): :
+  12-29 16:19:14.358 initGattService: uuid= 00001849-0000-1000-8000-00805f9b34fb
+  12-29 16:19:14.357 Register MediaControlGattService instance ccid= 2, features=  | PLAYER_NAME | TRACK_CHANGED | TRACK_TITLE | TRACK_DURATION | TRACK_POSITION | PLAYBACK_SPEED | SEEKING_SPEED | PLAYING_ORDER | PLAYING_ORDER_SUPPORTED | MEDIA_STATE | MEDIA_CONTROL_POINT | MEDIA_CONTROL_POINT_OPCODES_SUPPORTED | CONTENT_CONTROL_ID | PLAYER_NAME_NOTIFY | TRACK_TITLE_NOTIFY | TRACK_DURATION_NOTIFY | TRACK_POSITION_NOTIFY | PLAYBACK_SPEED_NOTIFY | SEEKING_SPEED_NOTIFY | PLAYING_ORDER_NOTIFY | MEDIA_CONTROL_POINT_OPCODES_SUPPORTED_NOTIFY
+      [12-29 16:52:51.316] (Elapsed: 218127ms)
+stack::gatt    last 61 tcb state transitions:
+stack::gatt    2026-12-29 16:19:14.388 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:19:14.388 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:19:14.807 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (58), hid (49), 
+stack::gatt    2026-12-29 16:19:28.532 xx:xx:xx:xx:1e:ae, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:19:28.532 xx:xx:xx:xx:1e:ae, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.nearby (59), 
+stack::gatt    2026-12-29 16:19:30.872 xx:xx:xx:xx:1e:ae, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:19:31.878 xx:xx:xx:xx:1e:ae, BT_TRANSPORT_LE, state: GATT_CH_CLOSE, No ACL holders
+stack::gatt    2026-12-29 16:19:33.593 xx:xx:xx:xx:14:ec, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:19:33.593 xx:xx:xx:xx:14:ec, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.nearby (60), 
+stack::gatt    2026-12-29 16:33:20.787 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:33:23.058 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:33:23.058 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:33:24.646 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:33:25.516 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:33:25.516 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:33:26.318 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (58), 
+stack::gatt    2026-12-29 16:33:26.318 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (58), 
+stack::gatt    2026-12-29 16:33:26.372 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_CLOSE, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (58), 
+stack::gatt    2026-12-29 16:33:26.496 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (62), hid (49), 
+stack::gatt    2026-12-29 16:38:28.868 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.batteryanalyzer (65), com.hihonor.hnbluetoothpencilmanager (62), hid (49), 
+stack::gatt    2026-12-29 16:40:52.118 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.batteryanalyzer (65), com.hihonor.hnbluetoothpencilmanager (62), 
+stack::gatt    2026-12-29 16:40:52.118 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.batteryanalyzer (65), com.hihonor.hnbluetoothpencilmanager (62), 
+stack::gatt    2026-12-29 16:40:52.242 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_CLOSE, ACL holders gatt_if: com.batteryanalyzer (65), com.hihonor.hnbluetoothpencilmanager (62), 
+stack::gatt    2026-12-29 16:45:33.433 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:45:35.393 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:45:35.393 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:45:36.564 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:45:37.498 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:45:37.498 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:45:38.124 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (66), hid (49), 
+stack::gatt    2026-12-29 16:45:49.031 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (66), 
+stack::gatt    2026-12-29 16:45:49.031 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (66), 
+stack::gatt    2026-12-29 16:45:49.217 xx:xx:xx:xx:d0:b0, BT_TRANSPORT_LE, state: GATT_CH_CLOSE, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (66), 
+stack::gatt    2026-12-29 16:46:07.228 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:46:09.173 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:46:09.173 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:46:10.340 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:46:11.275 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:46:11.275 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:46:11.982 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (67), hid (49), 
+stack::gatt    2026-12-29 16:46:22.410 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (67), 
+stack::gatt    2026-12-29 16:46:22.410 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (67), 
+stack::gatt    2026-12-29 16:46:22.589 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_CLOSE, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (67), 
+stack::gatt    2026-12-29 16:47:20.460 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:47:20.460 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.batteryanalyzer (68), 
+stack::gatt    2026-12-29 16:47:24.655 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:47:25.779 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_CLOSE, No ACL holders
+stack::gatt    2026-12-29 16:48:42.364 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, No ACL holders
+stack::gatt    2026-12-29 16:48:44.307 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:48:44.307 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:48:45.546 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), bta_dm_disc_gatt (44), 
+stack::gatt    2026-12-29 16:48:46.460 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:48:46.460 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: hid (49), 
+stack::gatt    2026-12-29 16:48:47.101 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:50:24.804 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: no.nordicsemi.android.mcp (70), com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:50:28.161 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:50:28.161 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:53:26.298 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: no.nordicsemi.android.mcp (71), com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:53:43.059 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:53:43.059 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+stack::gatt    2026-12-29 16:56:28.485 xx:xx:xx:xx:aa:4a, BT_TRANSPORT_LE, state: GATT_CH_OPEN, ACL holders gatt_if: no.nordicsemi.android.mcp (72), com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+TCB (GATT_MAX_PHY_CHANNEL: 8) in_use: 2
+  id: 0  address: xx:xx:xx:xx:aa:4a  transport: BT_TRANSPORT_LE  ch_state: GATT_CH_OPEN, ACL holders gatt_if: no.nordicsemi.android.mcp (72), com.hihonor.hnbluetoothpencilmanager (69), hid (49), 
+  id: 1  address: xx:xx:xx:xx:14:ec  transport: BT_TRANSPORT_LE  ch_state: GATT_CH_OPEN, ACL holders gatt_if: com.hihonor.nearby (60), 
+GATT offload sessions
+BTA_GATTC_CB state BTA_GATTC_STATE_ENABLED
+ ->conn_track (GATT_MAX_PHY_CHANNEL=16)
+ ->bg_track (BTA_GATTC_KNOWN_SR_MAX=255)
+  conn_id: 0x0048  address: xx:xx:xx:xx:aa:4a  transport: BT_TRANSPORT_LE  state: BTA_GATTC_CONN_ST
+  conn_id: 0x0045  address: xx:xx:xx:xx:aa:4a  transport: BT_TRANSPORT_LE  state: BTA_GATTC_CONN_ST
+  conn_id: 0x0031  address: xx:xx:xx:xx:aa:4a  transport: BT_TRANSPORT_LE  state: BTA_GATTC_CONN_ST
+  conn_id: 0x013c  address: xx:xx:xx:xx:14:ec  transport: BT_TRANSPORT_LE  state: BTA_GATTC_CONN_ST
+ ->known_server (BTA_GATTC_KNOWN_SR_MAX=255)
+  server_address: xx:xx:xx:xx:aa:4a  mtu: 23  blocked_conn_id: 000000  num_clcb: 3  state: BTA_GATTC_SERV_IDLE  connected: 1  srvc_disc_count: 0  disc_blocked_waiting_on_version: 0  srvc_hdl_chg: 0  srvc_hdl_db_hash: 0  update_count: 0
+  server_address: xx:xx:xx:xx:14:ec  mtu: 512  blocked_conn_id: 000000  num_clcb: 1  state: BTA_GATTC_SERV_IDLE  connected: 1  srvc_disc_count: 0  disc_blocked_waiting_on_version: 0  srvc_hdl_chg: 0  srvc_hdl_db_hash: 0  update_count: 0
+  GATT App ID: 54
+    VAP GATT Server IF: 0
+shim::legacy::bta::dm  last 0 gatt history entries
+shim::record 003 xx:xx:xx:xx:aa:4a BLE    cod:0-5-1c remote_info:11-24588-00210 sm4:0x00 SecureConn:F name:"HONOR Magic-Pencil 3" sec_prop:bredr_linkkey_known:F,le_linkkey_known:T,bond_type:BOND_TYPE_UNKNOWN,bredr_linkkey_type:COMBINATION,ble_enc_key_size:0,le_enc_key_size:16,bredr_authenticated:F,le_authenticated:F,16_digit_key_authenticated:F,bredr_encrypted:F,le_encrypted:T, pairing_algorithm:PairingAlgorithm::NONE(0x0), ble_pairing_algorithm:PairingAlgorithm::SC(0x4), in_resolving_list: F
+shim::btm  2026-12-29 16:48:44.375 SEC    RNR complete             : xx:xx:xx:xx:aa:4a hci_status:HCI_SUCCESS name:HONOR Magic-Pencil 3
+shim::btm  2026-12-29 16:48:45.459 API    Discovered GATT services : xx:xx:xx:xx:aa:4a 
+
+=== [5] Input devices (honor,ts_pen + Magic-Pencil input axes) ===
+    19: HONOR Magic-Pencil 3 Keyboard
+      Classes: KEYBOARD | EXTERNAL
+    18: HONOR Magic-Pencil 3 Mouse
+      Classes: CURSOR | EXTERNAL
+      Classes: KEYBOARD
+      Classes: SWITCH
+    3: honor,ts_pen
+      Classes: KEYBOARD | TOUCH
+      Classes: KEYBOARD
+      Classes: KEYBOARD
+      Classes: KEYBOARD
+      Classes: KEYBOARD | ALPHAKEY | DPAD | VIRTUAL
+      Classes: KEYBOARD
+      Classes: KEYBOARD | TOUCH | TOUCH_MT
+  Device 14: HONOR Magic-Pencil 3 Mouse
+      PRESSURE: source=MOUSE, min=0.000, max=1.000, flat=0.000, fuzz=0.000, resolution=0.000
+      Orientation: Rotation0
+      Orientation: Rotation270
+      Orientation: Rotation0
+      Orientation: Rotation0
+  Device 7: honor,ts_pen
+      X: source=TOUCHSCREEN | STYLUS, min=0.000, max=3199.900, flat=0.000, fuzz=0.000, resolution=0.000
+      Y: source=TOUCHSCREEN | STYLUS, min=0.000, max=2135.900, flat=0.000, fuzz=0.000, resolution=0.000
+      PRESSURE: source=TOUCHSCREEN | STYLUS, min=0.000, max=1.000, flat=0.000, fuzz=0.000, resolution=0.000
+      ORIENTATION: source=TOUCHSCREEN | STYLUS, min=-3.142, max=3.142, flat=0.000, fuzz=0.000, resolution=0.000
+      TILT: source=TOUCHSCREEN | STYLUS, min=0.000, max=1.571, flat=0.000, fuzz=0.000, resolution=0.000
+      Orientation: Rotation0
+        Orientation: Rotation0
+        Pressure: min=0, max=4096, flat=0, fuzz=0, resolution=0
+        Orientation: unknown range
+      InputDeviceOrientation: Rotation0
+        HaveTilt: true
+      Stylus Fusion:
+        Fused External Stylus Pointer ID: <not set>
+        External Stylus Data Timeout: 9223372036854775807
+        External Stylus Buttons Applied: 0x00000000
+      External Stylus State:
+        Pressure: <not set>
+      X: source=TOUCHSCREEN, min=0.000, max=3199.900, flat=0.000, fuzz=0.000, resolution=0.000
+      Y: source=TOUCHSCREEN, min=0.000, max=2135.900, flat=0.000, fuzz=0.000, resolution=0.000
+      PRESSURE: source=TOUCHSCREEN, min=0.000, max=1.000, flat=0.000, fuzz=0.000, resolution=0.000
+      ORIENTATION: source=TOUCHSCREEN, min=-1.571, max=1.571, flat=0.000, fuzz=0.000, resolution=0.000
+      Orientation: Rotation0
+        Orientation: Rotation0
+        Pressure: min=0, max=100, flat=0, fuzz=0, resolution=0
+        Orientation: min=-90, max=90, flat=0, fuzz=0, resolution=0
+      InputDeviceOrientation: Rotation0
+        HaveTilt: false
+      Stylus Fusion:
+        Fused External Stylus Pointer ID: <not set>
+        External Stylus Data Timeout: 9223372036854775807
+        External Stylus Buttons Applied: 0x00000000
+      External Stylus State:
+        Pressure: <not set>
+      Orientation: Rotation0
+      Orientation: Rotation0
+      Orientation: Rotation0
+      Orientation: Rotation0
+
+=== [6] Hall / attach state ===
+0x00002726) bu52053nvx HALL Sensor Wakeup | bu52            | ver: 393231 | type: qti.sensor.hall_effect(65538) | perm: n/a | flags: 0x00000003
+bu52053nvx HALL Sensor Wakeup: last 1 events
+bu52053nvx HALL Sensor Wakeup (handle=0x00002726, connections=6)
+	 com.hihonor.bluetooth.btdevicecircle.BlePeripheralController$HallListener | WakeLockRefCount 0 | uid 1002 | cache size 0 | max cache size 0 | has sensor access: true
+	 bu52053nvx HALL Sensor Wakeup 0x00002726 | first flush pending: false | pending flush events 0 
+	 bu52053nvx HALL Sensor Wakeup 0x00002726 | first flush pending: false | pending flush events 0 
+	 bu52053nvx HALL Sensor Wakeup 0x00002726 | first flush pending: false | pending flush events 0 
+	 bu52053nvx HALL Sensor Wakeup 0x00002726 | first flush pending: false | pending flush events 0 
+	 com.android.bluetooth.btservice.HwAdapterServiceEx$HallListener | WakeLockRefCount 0 | uid 1002 | cache size 0 | max cache size 0 | has sensor access: true
+	 bu52053nvx HALL Sensor Wakeup 0x00002726 | first flush pending: false | pending flush events 0 
+	 bu52053nvx HALL Sensor Wakeup 0x00002726 | first flush pending: false | pending flush events 0 
+16:34:01 + 0x00002726 pid= 3748 uid= 1000 samplingPeriod=  200000us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, v0.s0)
+16:33:06 - 0x00002726 pid= 3748 uid= 1000 samplingPeriod=   N/A  us batchingPeriod=   N/A  us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, v0.s0)
+16:23:05 + 0x00002726 pid= 3748 uid= 1000 samplingPeriod=  200000us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, v0.s0)
+16:19:15 + 0x00002726 pid= 3814 uid= 1000 samplingPeriod=       0us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, com.hihonor.systemserver.cover.CoverManagerService)
+16:19:14 - 0x00002726 pid= 3748 uid= 1000 samplingPeriod=   N/A  us batchingPeriod=   N/A  us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, v0.s0)
+16:19:14 + 0x00002726 pid= 5076 uid=10202 samplingPeriod=       0us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, com.hihonor.hnbluetoothpencilmanager.keyboard.HwKeyboardController)
+16:19:14 + 0x00002726 pid= 5076 uid=10202 samplingPeriod=       0us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, com.hihonor.hnbluetoothpencilmanager.pencil.HwPencilController)
+16:19:14 + 0x00002726 pid= 3763 uid= 1002 samplingPeriod=       0us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, com.hihonor.bluetooth.btdevicecircle.BlePeripheralController$HallListener)
+16:19:14 + 0x00002726 pid= 3763 uid= 1002 samplingPeriod=       0us batchingPeriod=       0us result=OK (sensor, package): (bu52053nvx HALL Sensor Wakeup, com.android.bluetooth.btservice.HwAdapterServiceEx$HallListener)
+
+=== [7] Raw identity key focus ===
+honor_bt_pencil_model_number=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_serial_id=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_mac_address=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_hardware_version=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_software_version=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_system_version=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_submodel_id=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_ota_type=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_battery_level=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_charging_state=cmd: Failure calling service settings: Failed transaction (2147483646)
+honor_bt_pencil_connection_state=cmd: Failure calling service settings: Failed transaction (2147483646)
+
+=== END ===
+saved: /sdcard/Download/magic-pencil-profile-20261229_165629.txt

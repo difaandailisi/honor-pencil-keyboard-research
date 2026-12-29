@@ -1,0 +1,13 @@
+[10:08:31][SYS] monitor start, duration 900s, interval 5s
+[10:09:07][HOST] [2026-12-29 10:09:03.936]: Warning: ControllerNumber [0] not allocated
+[10:09:07][HOST] [2026-12-29 10:09:04.472]: Error: DuplicateOutput() test failed [0x80070057] [src/platform/windows/display_base.cpp:641:test_dxgi_duplication]
+[10:09:17][HOST] [2026-12-29 10:09:13.265]: Warning: ControllerNumber [0] not allocated
+[10:09:17][HOST] [2026-12-29 10:09:13.810]: Error: DuplicateOutput() test failed [0x80070057] [src/platform/windows/display_base.cpp:641:test_dxgi_duplication]
+[10:09:17][HOST] [2026-12-29 10:09:14.668]: Info: Mouse mode set to: auto
+[10:09:33][HOST] [2026-12-29 10:09:30.500]: Info: Mouse mode set to: auto
+[10:09:33][HOST] [2026-12-29 10:09:30.503]: Info: Mouse mode set to: auto
+[10:09:33][HOST] [2026-12-29 10:09:31.100]: Info: Virtual audio device will use 24-bit to match default device
+[10:09:33][HOST] [2026-12-29 10:09:31.137]: Info: Changed virtual audio sink format to [S24 48000 2.0]
+[10:09:33][SYS] alive
+[10:09:48][HOST] [2026-12-29 10:09:44.076]: Warning: ControllerNumber [0] not allocated
+[10:09:48][HOST] [2026-12-29 10:09:44.633]: Error: DuplicateOutput() test failed [0x80070057] [src/platform/windows/display_base.cpp:641:test_dxgi_duplication]

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F9D58"/>
+    </marker>
+    <marker id="arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="720" fill="#F8FAFD"/>
+  <rect x="0" y="0" width="960" height="62" fill="#1D4ED8"/>
+  <text x="28" y="38" fill="#FFFFFF" font-size="21" font-weight="bold">Magic Pencil 3 → Sunshine → Windows Ink：现状链路与目标架构</text>
+  <text x="28" y="55" fill="#DBEAFE" font-size="11">蓝色 = 现存的笔迹链路 ｜ 灰色 = Miracast 临时枚举 ｜ 橙色/绿色 = 本报告提出的补齐方案</text>
+
+  <!-- Source box -->
+  <rect x="28" y="88" width="270" height="132" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="44" y="114" fill="#1D4ED8" font-size="14" font-weight="bold">源端：荣耀平板 MagicPad3 + Pencil 3</text>
+  <line x1="44" y1="124" x2="282" y2="124" stroke="#DBEAFE"/>
+  <text x="44" y="146" fill="#1F2937" font-size="12">① 笔尖 / 压感 / 倾斜 / 旋转</text>
+  <text x="44" y="164" fill="#64748B" font-size="11">   MotionEvent TOOL_TYPE_STYLUS</text>
+  <text x="44" y="190" fill="#1F2937" font-size="12">② 笔身键（不是 BTN_STYLUS）</text>
+  <text x="44" y="208" fill="#64748B" font-size="11">   evdev 240 → Android 755 瞬时键 / 广播</text>
+
+  <!-- Blue present path -->
+  <rect x="340" y="88" width="270" height="132" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="356" y="114" fill="#1D4ED8" font-size="14" font-weight="bold">现状：Moonlight V+ 客户端</text>
+  <line x1="356" y1="124" x2="594" y2="124" stroke="#BFDBFE"/>
+  <text x="356" y="146" fill="#1F2937" font-size="12">TouchInputHandler.sendPenEventForPointer()</text>
+  <text x="356" y="164" fill="#64748B" font-size="11">   仅读 BUTTON_STYLUS_PRIMARY / SECONDARY → 恒为 0</text>
+  <text x="356" y="190" fill="#1F2937" font-size="12">PEN_EVENT 编码 → 网络发送</text>
+  <text x="356" y="208" fill="#64748B" font-size="11">   MoonBridge.LI_PEN_BUTTON_* / pressure / tilt / rotation</text>
+
+  <rect x="650" y="88" width="282" height="132" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="666" y="114" fill="#1D4ED8" font-size="14" font-weight="bold">现状：Sunshine 主机端</text>
+  <line x1="666" y1="124" x2="916" y2="124" stroke="#BFDBFE"/>
+  <text x="666" y="146" fill="#1F2937" font-size="12">input.cpp : pen_update()</text>
+  <text x="666" y="164" fill="#64748B" font-size="11">   CreateSyntheticPointerDevice(PT_PEN)</text>
+  <text x="666" y="190" fill="#1F2937" font-size="12">注入笔迹 / 压感 / 倾斜；按钮压成 BARREL</text>
+  <text x="666" y="208" fill="#B91C1C" font-size="11">✕ 不向 PnP 注册 HID Digitizer 设备</text>
+
+  <line x1="298" y1="154" x2="336" y2="154" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="610" y1="154" x2="646" y2="154" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Windows result row 1 -->
+  <rect x="340" y="240" width="592" height="76" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="356" y="265" fill="#0F172A" font-size="13" font-weight="bold">Windows 指针层（WinRT PointerDevice）</text>
+  <text x="356" y="288" fill="#0F9D58" font-size="12">✓ Type=Pen, MaxContacts=1 ｜ 画图 / OneNote 笔迹、压感 42..1023、tilt/rotation、errors=0</text>
+  <text x="356" y="306" fill="#64748B" font-size="11">DeviceId / ProviderDescriptor 为空 = 合成指针指纹</text>
+  <line x1="791" y1="220" x2="791" y2="236" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Miracast temporary path -->
+  <rect x="28" y="240" width="270" height="76" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="44" y="265" fill="#475569" font-size="13" font-weight="bold">Miracast 无线显示器（临时）</text>
+  <text x="44" y="288" fill="#475569" font-size="11">miradisp.inf + Lower Filters = vhf</text>
+  <text x="44" y="306" fill="#475569" font-size="11">→ HID\VID_045E&amp;PID_9007 (UP:000D_U:0002)</text>
+  <line x1="298" y1="278" x2="336" y2="278" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)" stroke-dasharray="4 3"/>
+
+  <rect x="340" y="332" width="592" height="68" rx="10" fill="#FFF7ED" stroke="#D97706" stroke-width="1.5"/>
+  <text x="356" y="356" fill="#B45309" font-size="13" font-weight="bold">Windows PnP 设备层 / 「笔和 Windows Ink」设置页</text>
+  <text x="356" y="379" fill="#92400E" font-size="12">⚠ 仅 Miracast 会话期间出现 HID-compliant 手写笔；不带 Barrel 按钮，随投屏断开消失</text>
+  <text x="356" y="395" fill="#64748B" font-size="11">现状：设置页下拉框（单击/双击/长按）无法由 Sunshine 合成指针或 Miracast 虚拟笔驱动</text>
+  <line x1="791" y1="316" x2="791" y2="328" stroke="#D97706" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Section divider for solution -->
+  <line x1="28" y1="424" x2="932" y2="424" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="28" y="450" fill="#0F172A" font-size="15" font-weight="bold">本报告提出的补齐方案（三阶段）</text>
+
+  <!-- Stage 1 -->
+  <rect x="28" y="466" width="270" height="150" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="44" y="492" fill="#B45309" font-size="14" font-weight="bold">阶段 1：V+ 笔身键桥接</text>
+  <line x1="44" y1="502" x2="282" y2="502" stroke="#FDE68A"/>
+  <text x="44" y="522" fill="#1F2937" font-size="11">新增 StylusBridge（迁移自 HandwritingPenBattery）</text>
+  <text x="44" y="540" fill="#1F2937" font-size="11">· evdev 240 常驻监听 + RealPenResolver 真笔门控</text>
+  <text x="44" y="558" fill="#1F2937" font-size="11">· StylusGestureDetector：单击 / 双击 / 800ms 防抖</text>
+  <text x="44" y="576" fill="#1F2937" font-size="11">· 双击 → 置 LI_PEN_BUTTON_PRIMARY（Barrel）</text>
+  <text x="44" y="594" fill="#1F2937" font-size="11">· 或经 Sunshine 键盘通道发 Win+Shift+S 截图</text>
+
+  <!-- Stage 2 -->
+  <rect x="340" y="466" width="270" height="150" rx="10" fill="#ECFDF5" stroke="#0F9D58" stroke-width="2"/>
+  <text x="356" y="492" fill="#047857" font-size="14" font-weight="bold">阶段 2：PnP 虚拟 HID Digitizer Pen</text>
+  <line x1="356" y1="502" x2="594" y2="502" stroke="#A7F3D0"/>
+  <text x="356" y="522" fill="#1F2937" font-size="11">底座 A：HIDMaestro 2.4.5（UMDF2，MIT）</text>
+  <text x="356" y="540" fill="#1F2937" font-size="11">   HidDescriptorBuilder().Pen() + SubmitPen()</text>
+  <text x="356" y="558" fill="#1F2937" font-size="11">底座 B：Sunshine remote_usb USB/IP HID 框架</text>
+  <text x="356" y="576" fill="#1F2937" font-size="11">   Usage Page 0x0D / Pen 0x02 + Barrel / Eraser</text>
+  <text x="356" y="594" fill="#1F2937" font-size="11">pen_update() 同步写入 HID 输入报告</text>
+
+  <!-- Stage 3 -->
+  <rect x="650" y="466" width="282" height="150" rx="10" fill="#ECFDF5" stroke="#0F9D58" stroke-width="2"/>
+  <text x="666" y="492" fill="#047857" font-size="14" font-weight="bold">阶段 3：Windows Ink 原生功能</text>
+  <line x1="666" y1="502" x2="916" y2="502" stroke="#A7F3D0"/>
+  <text x="666" y="522" fill="#1F2937" font-size="11">✓ PnP 常驻「HID-compliant 手写笔」</text>
+  <text x="666" y="540" fill="#1F2937" font-size="11">✓ 设置页「笔和 Windows Ink」稳定可见</text>
+  <text x="666" y="558" fill="#1F2937" font-size="11">✓ 按钮用途上报 → 单击/双击/长按可配置</text>
+  <text x="666" y="576" fill="#1F2937" font-size="11">✓ 压感 / 倾斜 / 橡皮擦 / 悬停全链路</text>
+  <text x="666" y="594" fill="#92400E" font-size="11">⚠ 快捷方式是否真触发需真机验证</text>
+
+  <line x1="298" y1="541" x2="336" y2="541" stroke="#D97706" stroke-width="2" marker-end="url(#arra)"/>
+  <line x1="610" y1="541" x2="646" y2="541" stroke="#0F9D58" stroke-width="2" marker-end="url(#arrg)"/>
+
+  <!-- Footnote -->
+  <rect x="28" y="638" width="904" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="44" y="660" fill="#334155" font-size="12" font-weight="bold">关键结论：笔迹已通（Sunshine 合成指针），缺的是 PnP 设备枚举与笔身键源信号。</text>
+  <text x="44" y="680" fill="#64748B" font-size="11">只改 Sunshine + V+ 可实现功能效果；要让 Windows 设置页原生下拉框真正驱动串流笔，必须新增向 PnP 注册的虚拟 HID Digitizer 驱动。</text>
+</svg>
