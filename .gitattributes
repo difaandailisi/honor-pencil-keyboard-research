@@ -1,0 +1,11 @@
+# 保证采集脚本在 Windows 检出后仍为 LF，避免 CRLF 破坏 shell 执行
+*.sh text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.evemu text eol=lf
+*.bin binary
+*.png binary
+*.miora binary
